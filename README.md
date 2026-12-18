@@ -1,6 +1,6 @@
 # The Sims 4 DLC Unlocker
 
-An all-in-one **The Sims 4 DLC Unlocker and Management Tool** designed to simplify the process of unlocking, managing, and configuring downloadable content (DLC) for The Sims 4.
+An all-in-one **The Sims 4 DLC Unlocker Tool** designed to simplify the process of unlocking, managing, and configuring downloadable content (DLC) for The Sims 4.
 
 Supports EA App, Steam, and Epic Games installations, with compatibility for both modded and unmodded versions of the game.
 
@@ -9,7 +9,7 @@ Supports EA App, Steam, and Epic Games installations, with compatibility for bot
 ## 🔗 Latest Release
 
 - **💾 Version:** 2.4.0.6
-- **🔗 Download:** [Latest Releases](https://github.com/)
+- **🔗 Download:** [Latest Releases](https://github.com/Sims4DLCUnlockerTool/.github/releases)
 
 ---
 
